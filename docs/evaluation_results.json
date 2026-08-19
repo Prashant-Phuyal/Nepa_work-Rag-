@@ -1,0 +1,146 @@
+{
+  "generated_at": "2026-08-19T09:59:33.620097+00:00",
+  "configuration": {
+    "embedding_model": "BAAI/bge-small-en-v1.5",
+    "top_k": 5,
+    "score_threshold": 0.55,
+    "indexed_chunks": 16
+  },
+  "metrics": {
+    "retrieval_hit_rate_at_k": 1.0,
+    "mean_reciprocal_rank": 1.0,
+    "fallback_accuracy": 1.0,
+    "mean_retrieval_latency_ms": 50.42,
+    "p95_retrieval_latency_ms": 52.79
+  },
+  "cases": [
+    {
+      "question": "What fields does POST /api/v1/query accept?",
+      "expected_source": "01_fastapi.md",
+      "retrieved_sources": [
+        "knowledge_base/01_fastapi.md",
+        "knowledge_base/02_streaming.md",
+        "knowledge_base/04_langchain_rag.md",
+        "knowledge_base/07_operations.md",
+        "knowledge_base/05_guardrails.md"
+      ],
+      "rank": 1,
+      "top_score": 0.6807,
+      "predicted_fallback": false,
+      "fallback_correct": true,
+      "latency_ms": 60.42
+    },
+    {
+      "question": "Which SSE event contains citations and final timings?",
+      "expected_source": "02_streaming.md",
+      "retrieved_sources": [
+        "knowledge_base/02_streaming.md",
+        "knowledge_base/02_streaming.md",
+        "knowledge_base/05_guardrails.md",
+        "knowledge_base/06_observability.md",
+        "knowledge_base/06_observability.md"
+      ],
+      "rank": 1,
+      "top_score": 0.7433,
+      "predicted_fallback": false,
+      "fallback_correct": true,
+      "latency_ms": 51.47
+    },
+    {
+      "question": "Why is Qdrant local mode used in this project?",
+      "expected_source": "03_qdrant.md",
+      "retrieved_sources": [
+        "knowledge_base/03_qdrant.md",
+        "knowledge_base/03_qdrant.md",
+        "knowledge_base/07_operations.md",
+        "knowledge_base/07_operations.md",
+        "knowledge_base/01_fastapi.md"
+      ],
+      "rank": 1,
+      "top_score": 0.7621,
+      "predicted_fallback": false,
+      "fallback_correct": true,
+      "latency_ms": 52.79
+    },
+    {
+      "question": "What are the default chunk size and overlap?",
+      "expected_source": "04_langchain_rag.md",
+      "retrieved_sources": [
+        "knowledge_base/04_langchain_rag.md",
+        "knowledge_base/03_qdrant.md",
+        "knowledge_base/06_observability.md",
+        "knowledge_base/05_guardrails.md",
+        "knowledge_base/03_qdrant.md"
+      ],
+      "rank": 1,
+      "top_score": 0.7616,
+      "predicted_fallback": false,
+      "fallback_correct": true,
+      "latency_ms": 49.65
+    },
+    {
+      "question": "What happens when retrieval confidence is too low?",
+      "expected_source": "05_guardrails.md",
+      "retrieved_sources": [
+        "knowledge_base/05_guardrails.md",
+        "knowledge_base/06_observability.md",
+        "knowledge_base/05_guardrails.md",
+        "knowledge_base/06_observability.md",
+        "knowledge_base/03_qdrant.md"
+      ],
+      "rank": 1,
+      "top_score": 0.6058,
+      "predicted_fallback": false,
+      "fallback_correct": true,
+      "latency_ms": 49.01
+    },
+    {
+      "question": "Which latency components are logged?",
+      "expected_source": "06_observability.md",
+      "retrieved_sources": [
+        "knowledge_base/06_observability.md",
+        "knowledge_base/02_streaming.md",
+        "knowledge_base/01_fastapi.md",
+        "knowledge_base/06_observability.md",
+        "knowledge_base/01_fastapi.md"
+      ],
+      "rank": 1,
+      "top_score": 0.7608,
+      "predicted_fallback": false,
+      "fallback_correct": true,
+      "latency_ms": 44.09
+    },
+    {
+      "question": "How do I start the Streamlit interface?",
+      "expected_source": "07_operations.md",
+      "retrieved_sources": [
+        "knowledge_base/07_operations.md",
+        "knowledge_base/02_streaming.md",
+        "knowledge_base/07_operations.md",
+        "knowledge_base/01_fastapi.md",
+        "knowledge_base/02_streaming.md"
+      ],
+      "rank": 1,
+      "top_score": 0.7043,
+      "predicted_fallback": false,
+      "fallback_correct": true,
+      "latency_ms": 48.97
+    },
+    {
+      "question": "What is the company's annual leave policy?",
+      "expected_source": null,
+      "retrieved_sources": [
+        "knowledge_base/02_streaming.md",
+        "knowledge_base/01_fastapi.md",
+        "knowledge_base/06_observability.md",
+        "knowledge_base/07_operations.md",
+        "knowledge_base/05_guardrails.md"
+      ],
+      "rank": null,
+      "top_score": 0.5135,
+      "predicted_fallback": true,
+      "fallback_correct": true,
+      "latency_ms": 46.97
+    }
+  ]
+}

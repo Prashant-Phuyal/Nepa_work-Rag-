@@ -1,0 +1,10 @@
+[
+  {"question": "What fields does POST /api/v1/query accept?", "expected_source": "01_fastapi.md", "should_fallback": false},
+  {"question": "Which SSE event contains citations and final timings?", "expected_source": "02_streaming.md", "should_fallback": false},
+  {"question": "Why is Qdrant local mode used in this project?", "expected_source": "03_qdrant.md", "should_fallback": false},
+  {"question": "What are the default chunk size and overlap?", "expected_source": "04_langchain_rag.md", "should_fallback": false},
+  {"question": "What happens when retrieval confidence is too low?", "expected_source": "05_guardrails.md", "should_fallback": false},
+  {"question": "Which latency components are logged?", "expected_source": "06_observability.md", "should_fallback": false},
+  {"question": "How do I start the Streamlit interface?", "expected_source": "07_operations.md", "should_fallback": false},
+  {"question": "What is the company's annual leave policy?", "expected_source": null, "should_fallback": true}
+]

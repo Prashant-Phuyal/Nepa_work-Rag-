@@ -1,0 +1,17 @@
+# Pytest discovers tests under `tests/` and can import the local `app` package.
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+# Automatically support async test functions marked with `pytest.mark.asyncio`.
+asyncio_mode = "auto"
+
+# Ruff provides fast linting and import-order checks for Python 3.11 source.
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+# E/F: errors, I: imports, B: likely bugs, UP: modern Python syntax.
+select = ["E", "F", "I", "B", "UP"]
+# FastAPI dependency defaults intentionally use `Depends(...)` in signatures.
+ignore = ["B008"]
